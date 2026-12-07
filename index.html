@@ -64,7 +64,9 @@ header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba
 .phone .pill.top{top:12px}
 .phone .pill.bottom{bottom:12px}
 .phone.has-video:hover .pill.bottom,.phone.has-video:focus-visible .pill.bottom{background:var(--accent);color:var(--ink)}
-.p1{color:var(--ground)}
+.v1{flex:0 1 230px}
+.v2{flex:0 1 230px;margin-top:56px}
+.phones{align-items:flex-start}
 .p1{flex:0 1 150px;background:#2B2D33;color:var(--ground);margin-bottom:40px}
 .p2{flex:0 1 180px;background:var(--accent)}
 .p3{flex:0 1 150px;background:#E6E0D2;margin-bottom:72px}
@@ -138,7 +140,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;
 footer a{color:var(--ground)}
 footer .logo{margin-bottom:10px}
 footer .logo img{height:36px}
-@media(max-width:600px){.phones{gap:10px;align-items:center}.p2{flex:0 0 46%;margin-bottom:0}.p1,.p3{flex:0 0 25%;margin-bottom:0;padding:10px}.phone .tag,.phone .cap{font-size:10.5px}.phone .pill{font-size:10.5px;padding:5px 8px;left:8px}.phone .pill.top{top:8px}.phone .pill.bottom{bottom:8px}}
+@media(max-width:600px){.phones{gap:12px;align-items:flex-start}.v1,.v2{flex:0 0 calc(50% - 6px)}.v2{margin-top:32px}.phone .pill{font-size:10.5px;padding:5px 8px;left:8px}.phone .pill.top{top:8px}.phone .pill.bottom{bottom:8px}}
 </style>
 </head>
 <body>
@@ -171,23 +173,17 @@ footer .logo img{height:36px}
 <p class="small">Month-to-month · You approve every post · Working on AEST hours</p>
 </div>
 <div class="phones" aria-label="Sample short videos">
-<!-- Sample tiles. A video tile: <a class="phone has-video" href="samples/NAME-full.mp4"> with a muted looping <video> inside.
-Files live in /samples: NAME-loop.mp4 (6-10s, 540x960, no sound), NAME-full.mp4 (with sound), NAME-poster.jpg -->
-<div class="phone p1">
-<span class="tag">@yourskincare</span>
-<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l6-3.5z"/></svg>
-<span class="cap">Sample Reel: new serum, 3 ways</span>
-</div>
-<a class="phone p2 has-video" href="samples/cafe-full.mp4" target="_blank" rel="noopener" aria-label="Watch the café sample Reel with sound">
+<!-- Video tiles. Files live in /samples: NAME-loop.mp4 (6-10s, 540x960, no sound), NAME-full.mp4 (with sound), NAME-poster.jpg -->
+<a class="phone v1 has-video" href="samples/cafe-full.mp4" target="_blank" rel="noopener" aria-label="Watch the menu sample Reel with sound">
 <video src="samples/cafe-loop.mp4" poster="samples/cafe-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
-<span class="pill top">Café menu Reel</span>
+<span class="pill top">Menu Reel</span>
 <span class="pill bottom">▶ Watch with sound</span>
 </a>
-<div class="phone p3">
-<span class="tag">@yourlabel</span>
-<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l6-3.5z"/></svg>
-<span class="cap">Sample Reel: the new drop, styled</span>
-</div>
+<a class="phone v2 has-video" href="samples/venue-full.mp4" target="_blank" rel="noopener" aria-label="Watch the venue sample Reel with sound">
+<video src="samples/venue-loop.mp4" poster="samples/venue-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<span class="pill top">Venue Reel</span>
+<span class="pill bottom">▶ Watch with sound</span>
+</a>
 </div>
 </div>
 </section>
