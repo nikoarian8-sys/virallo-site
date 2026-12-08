@@ -64,8 +64,9 @@ header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba
 .phone .pill.top{top:12px}
 .phone .pill.bottom{bottom:12px}
 .phone.has-video:hover .pill.bottom,.phone.has-video:focus-visible .pill.bottom{background:var(--accent);color:var(--ink)}
-.v1{flex:0 1 230px}
-.v2{flex:0 1 230px;margin-top:56px}
+.v1{flex:0 1 190px}
+.v2{flex:0 1 190px;margin-top:56px}
+.v3{flex:0 1 190px;margin-top:20px}
 .phones{align-items:flex-start}
 .p1{flex:0 1 150px;background:#2B2D33;color:var(--ground);margin-bottom:40px}
 .p2{flex:0 1 180px;background:var(--accent)}
@@ -140,7 +141,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;
 footer a{color:var(--ground)}
 footer .logo{margin-bottom:10px}
 footer .logo img{height:36px}
-@media(max-width:600px){.phones{gap:12px;align-items:flex-start}.v1,.v2{flex:0 0 calc(50% - 6px)}.v2{margin-top:32px}.phone .pill{font-size:10.5px;padding:5px 8px;left:8px}.phone .pill.top{top:8px}.phone .pill.bottom{bottom:8px}}
+@media(max-width:600px){.phones{gap:8px;align-items:flex-start}.v1,.v2,.v3{flex:0 0 calc(33.33% - 6px)}.v2{margin-top:28px}.v3{margin-top:12px}.phone .pill{font-size:9.5px;padding:4px 7px;left:6px}.phone .pill.bottom{display:none}.phone .pill.top{top:8px}.phone .pill.bottom{bottom:8px}}
 </style>
 </head>
 <body>
@@ -182,6 +183,11 @@ footer .logo img{height:36px}
 <a class="phone v2 has-video" href="samples/venue-full.mp4" target="_blank" rel="noopener" aria-label="Watch the venue sample Reel with sound">
 <video src="samples/venue-loop.mp4" poster="samples/venue-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
 <span class="pill top">Venue Reel</span>
+<span class="pill bottom">▶ Watch with sound</span>
+</a>
+<a class="phone v3 has-video" href="samples/coffee-full.mp4" target="_blank" rel="noopener" aria-label="Watch the coffee sample Reel with sound">
+<video src="samples/coffee-loop.mp4" poster="samples/coffee-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+<span class="pill top">Coffee Reel</span>
 <span class="pill bottom">▶ Watch with sound</span>
 </a>
 </div>
