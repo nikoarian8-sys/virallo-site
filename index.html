@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Virallo — Short-form content for Australian brands</title>
-<meta name="description" content="Send us your raw clips once a month. We turn them into ready-to-post Reels and TikToks for Australian food, beauty and fashion brands. Month-to-month, you approve every post.">
-<meta property="og:title" content="Virallo — Short-form content for Australian brands">
-<meta property="og:description" content="A steady stream of ready-to-post Reels and TikToks, made from your own clips. Month-to-month, you approve every post.">
+<title>Virallo — Short-form video for cafés and restaurants</title>
+<meta name="description" content="Short-form video for Australian cafés, restaurants and bakeries. You film a few minutes of service; we plan, edit, caption and post your Reels. One-month minimum, you approve every post.">
+<meta property="og:title" content="Virallo — Short-form video for cafés and restaurants">
+<meta property="og:description" content="We plan, edit, caption and post your Reels from the clips on your phone. One-month minimum, you approve every post.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://virallo.agency/">
 <link rel="canonical" href="https://virallo.agency/">
@@ -15,333 +15,225 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ground:#F6F4EF;--ink:#16171B;--body:#3A3B40;--muted:#55565C;--line:#E2DED4;--accent:#FF6A2B;--sand:#ECE8DE;--on-dark:#C9C7C0}
-*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ground);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:var(--ink)}a:hover{color:#B8360A}
-h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}
-p{margin:0}
+body{margin:0;background:#F6F4EF}
+*,*::before,*::after{box-sizing:border-box}
+img,video{max-width:100%}
+a{color:#16171B}a:hover{color:#B8360A}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.eyebrow{font-size:14px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-.h2{font-size:clamp(32px,3.6vw,46px);line-height:1.08;letter-spacing:-1px}
-.lede{font-size:19px;color:var(--body);max-width:660px}
-.section{padding:96px 0}
-.row{display:flex;flex-wrap:wrap;gap:20px}
-.card{flex:1 1 300px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
-.card h3{font-size:22px;margin-bottom:10px}
-.card p,.card li{color:var(--body)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;font-family:inherit}
-.btn-accent{background:var(--accent);border-color:var(--accent);color:var(--ink)}
-.btn-dark{background:var(--ink);color:var(--ground)}
-.btn:hover{filter:brightness(0.95);color:inherit}
-/* nav */
-header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(246,244,239,.94);backdrop-filter:blur(8px);z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-.logo{display:inline-flex;align-items:center;text-decoration:none}
-.logo img{display:block;height:32px;width:auto}
-.logo span{color:var(--accent)}
-.navlinks{display:flex;gap:28px}
-.navlinks a{text-decoration:none;font-size:15px;font-weight:500}
-.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
-@media(max-width:860px){.navlinks{display:none}}
-/* hero */
-.hero{padding:80px 0 72px}
-.hero .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
-.hero-copy{flex:1 1 520px;min-width:0}
-.hero h1{font-size:clamp(40px,5.4vw,68px);line-height:1.02;letter-spacing:-2px;margin:8px 0 24px}
-.hero .sub{font-size:20px;line-height:1.5;color:var(--body);max-width:560px;margin-bottom:32px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-.small{font-size:15px;color:var(--muted)}
-.phones{flex:1 1 400px;min-width:0;display:flex;gap:16px;justify-content:center;align-items:flex-end}
-.phone{aspect-ratio:9/16;border-radius:20px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
-.phone video,.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.phone .tag{font-size:12px;font-weight:600;position:relative}
-.phone .cap{font-size:13px;font-weight:600;line-height:1.3;position:relative}
-.phone svg{align-self:center;position:relative}
-.phone.has-video{padding:0;background:#16171B;text-decoration:none;color:#fff}
-.phone .pill{position:absolute;left:12px;background:rgba(22,23,27,.72);color:#fff;font-size:12px;font-weight:600;line-height:1;padding:7px 10px;border-radius:999px}
-.phone .pill.top{top:12px}
-.phone .pill.bottom{bottom:12px}
-.phone.has-video:hover .pill.bottom,.phone.has-video:focus-visible .pill.bottom{background:var(--accent);color:var(--ink)}
-.v1{flex:0 1 190px}
-.v2{flex:0 1 190px;margin-top:56px}
-.v3{flex:0 1 190px;margin-top:20px}
-.phones{align-items:flex-start}
-.p1{flex:0 1 150px;background:#2B2D33;color:var(--ground);margin-bottom:40px}
-.p2{flex:0 1 180px;background:var(--accent)}
-.p3{flex:0 1 150px;background:#E6E0D2;margin-bottom:72px}
-/* proof */
-.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0}
-.proof .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
-.proof .names{display:flex;flex-wrap:wrap;gap:12px 40px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;color:var(--body)}
-/* how */
-.dark{background:var(--ink);color:var(--ground)}
-.dark .eyebrow{color:var(--accent)}
-.step{flex:1 1 230px;border-top:2px solid var(--accent);padding-top:20px}
-.step .num{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;color:var(--accent);margin-bottom:8px}
-.step h3{font-family:Inter,sans-serif;font-size:20px;margin-bottom:8px}
-.step p{color:var(--on-dark)}
-/* industries */
-.card ul{margin:0;padding-left:20px}
-.card .h3big{font-size:26px;margin-bottom:12px}
-/* work */
-.sand{background:var(--sand)}
-.case{flex:1 1 300px;background:#fff;border-radius:16px;padding:32px}
-.case .client{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:4px}
-.case h3{font-size:22px;margin-bottom:20px}
-.case .big{font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;line-height:1}
-.case .what{color:var(--body);margin:4px 0 16px}
-.case .note{font-size:15px;color:var(--muted)}
-/* why */
-.why .wrap{display:flex;flex-wrap:wrap;gap:56px}
-.why .left{flex:1 1 360px;min-width:0}
-.why .grid{flex:1 1 480px;min-width:0;display:flex;flex-wrap:wrap;gap:28px 32px}
-.why .grid div{flex:1 1 210px}
-.why .grid h3{font-family:Inter,sans-serif;font-size:19px;margin-bottom:6px}
-.why .grid p{color:var(--body)}
-/* packages */
-.packages{background:#fff;border-top:1px solid var(--line)}
-.pkg{flex:1 1 300px;border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:20px}
-.pkg h3{font-size:26px;margin-bottom:6px}
-.pkg .desc{color:var(--muted)}
-.pkg .price{font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700}
-.pkg ul{margin:0;padding-left:20px;color:var(--body);flex-grow:1}
-.pkg .btn{width:100%;min-height:48px;font-size:16px}
-.pkg.featured{background:var(--ink);color:var(--ground);border:2px solid var(--ink)}
-.pkg.featured .desc,.pkg.featured .small{color:var(--on-dark)}
-.pkg.featured ul{color:#E2DFD8}
-.badge{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--accent);color:var(--ink);font-size:13px;font-weight:600;margin-bottom:10px}
-.pilot{margin-top:20px;border-radius:16px;background:var(--ground);padding:24px 32px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between}
-/* audit */
-.audit{background:var(--accent)}
-.audit .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
-.audit .copy{flex:1 1 440px;min-width:0}
-.audit h2{font-size:clamp(34px,4vw,52px);line-height:1.04;letter-spacing:-1.5px;margin-bottom:16px}
-.audit .copy p{font-size:19px;margin-bottom:16px}
-form{flex:1 1 400px;min-width:0;background:#fff;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:16px}
-label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
-input{min-height:46px;border:1px solid #C9C4B6;border-radius:10px;padding:0 14px;font:inherit;font-weight:400;font-size:16px;background:#fff;color:var(--ink)}
-input:focus{outline:2px solid var(--ink);outline-offset:1px}
-.hp{position:absolute;left:-9999px}
-/* faq */
-.faq .wrap{display:flex;flex-wrap:wrap;gap:48px}
-.faq h2{flex:1 1 300px}
-.faq .list{flex:2 1 560px;min-width:0}
-details{border-top:1px solid #D6D1C4;padding:22px 0}
-details:last-child{border-bottom:1px solid #D6D1C4}
-summary{cursor:pointer;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:'+';font-size:24px;line-height:1}
-details[open] summary::after{content:'–'}
-details p{color:var(--body);margin-top:10px}
-/* footer */
-footer{background:var(--ink);color:var(--on-dark);padding:48px 0}
-footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
-footer a{color:var(--ground)}
-footer .logo{margin-bottom:10px}
-footer .logo img{height:36px}
-@media(max-width:600px){.phones{gap:8px;align-items:flex-start}.v1,.v2,.v3{flex:0 0 calc(33.33% - 6px)}.v2{margin-top:28px}.v3{margin-top:12px}.phone .pill{font-size:9.5px;padding:4px 7px;left:6px}.phone .pill.bottom{display:none}.phone .pill.top{top:8px}.phone .pill.bottom{bottom:8px}}
+.navlinks{display:flex;gap:28px;align-items:center}
+.phones{flex:1 1 420px;min-width:0;display:flex;gap:14px;justify-content:center;align-items:flex-start}
+.phone{position:relative;display:block;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#2B2D33;flex:0 1 180px;text-decoration:none}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.v2{margin-top:48px}.v3{margin-top:18px}
+.phone .pill{position:absolute;left:12px;background:rgba(22,23,27,.75);color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px}
+.phone .pill.top{top:12px}.phone .pill.bottom{bottom:12px}
+.phone:hover .pill.bottom{background:#FF6A2B;color:#16171B}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+input:focus,button:focus-visible,a:focus-visible{outline:2px solid #FF6A2B;outline-offset:2px}
+@media (max-width:860px){.navlinks{display:none}}
+@media (max-width:600px){.wrap{padding:0 18px}.phones{gap:8px}.phone{flex:0 0 calc(33.33% - 6px);border-radius:14px}.v2{margin-top:28px}.v3{margin-top:12px}.phone .pill{font-size:9.5px;padding:4px 7px;left:6px}.phone .pill.top{top:6px}.phone .pill.bottom{display:none}section{padding-top:64px!important;padding-bottom:64px!important}}
 </style>
 </head>
 <body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #16171B; background: #F6F4EF; font-size: 17px; line-height: 1.55">
 
-<header>
-<div class="wrap nav">
-<a class="logo" href="#top"><img src="logo.png" alt="Virallo" width="105" height="32"></a>
+<header style="border-bottom: 1px solid #E2DED4; background: #F6F4EF">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px">
+<a href="#top" style="display: inline-flex; align-items: center"><img src="logo.png" alt="Virallo" style="height: 32px; width: auto; display: block"></a>
 <nav class="navlinks" aria-label="Main">
-<a href="#how">How it works</a>
-<a href="#work">Our work</a>
-<a href="#packages">Packages</a>
-<a href="#faq">FAQ</a>
+<a href="#how" style="text-decoration: none; font-size: 15px; font-weight: 500">How it works</a>
+<a href="#work" style="text-decoration: none; font-size: 15px; font-weight: 500">Our work</a>
+<a href="#pricing" style="text-decoration: none; font-size: 15px; font-weight: 500">Pricing</a>
+<a href="#faq" style="text-decoration: none; font-size: 15px; font-weight: 500">FAQ</a>
 </nav>
-<a class="btn btn-dark" href="#audit">Get a free audit</a>
+<a href="#audit" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #16171B; color: #F6F4EF; text-decoration: none; font-size: 15px; font-weight: 600">Get a free audit</a>
 </div>
 </header>
 
-<main id="top">
-
-<section class="hero">
-<div class="wrap">
-<div class="hero-copy">
-<p class="eyebrow">Short-form content for Australian food, beauty &amp; fashion brands</p>
-<h1>Show up on Reels and TikTok every week. Without editing every night.</h1>
-<p class="sub">Send us your raw clips once a month. We turn them into a steady stream of ready-to-post short videos, written, edited and scheduled, so your feed never goes quiet when the shop gets busy.</p>
-<div class="ctas">
-<a class="btn btn-accent" href="#audit">Get a free video audit</a>
-<a class="btn" href="#packages">See packages</a>
+<section id="top" style="padding: 80px 0 72px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0 0 20px; font-size: 14px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #55565C">Short-form video for cafés, restaurants &amp; bakeries</p>
+<h1 style="margin: 0 0 24px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 5.2vw, 66px); line-height: 1.02; letter-spacing: -2px">Short-form that fills tables. Made from the clips on your phone.</h1>
+<p style="margin: 0 0 32px; font-size: 20px; line-height: 1.5; color: #3A3B40; max-width: 560px">You film a few minutes of service. We plan the month, edit the Reels, write the captions and post them, so your venue stays on people's feeds between visits.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px">
+<a href="#audit" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #FF6A2B; color: #16171B; text-decoration: none; font-weight: 600; font-size: 17px">Get a free audit</a>
+<a href="#pricing" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; border: 1.5px solid #16171B; color: #16171B; text-decoration: none; font-weight: 600; font-size: 17px">See pricing</a>
 </div>
-<p class="small">Month-to-month · You approve every post · Working on AEST hours</p>
+<p style="margin: 0; font-size: 15px; color: #55565C">One-month minimum · You approve every post · On-time delivery, or your first month is free</p>
 </div>
-<div class="phones" aria-label="Sample short videos">
-<!-- Video tiles. Files live in /samples: NAME-loop.mp4 (6-10s, 540x960, no sound), NAME-full.mp4 (with sound), NAME-poster.jpg -->
-<a class="phone v1 has-video" href="samples/cafe-full.mp4" target="_blank" rel="noopener" aria-label="Watch the menu sample Reel with sound">
-<video src="samples/cafe-loop.mp4" poster="samples/cafe-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
-<span class="pill top">Menu Reel</span>
-<span class="pill bottom">▶ Watch with sound</span>
-</a>
-<a class="phone v2 has-video" href="samples/coffee-full.mp4" target="_blank" rel="noopener" aria-label="Watch the coffee sample Reel with sound">
-<video src="samples/coffee-loop.mp4" poster="samples/coffee-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
-<span class="pill top">Coffee Reel</span>
-<span class="pill bottom">▶ Watch with sound</span>
-</a>
-<a class="phone v3 has-video" href="samples/venue-full.mp4" target="_blank" rel="noopener" aria-label="Watch the venue sample Reel with sound">
-<video src="samples/venue-loop.mp4" poster="samples/venue-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
-<span class="pill top">Venue Reel</span>
-<span class="pill bottom">▶ Watch with sound</span>
-</a>
+<div class="phones">
+<a class="phone v1" href="samples/cafe-full.mp4" target="_blank" rel="noopener" aria-label="Watch the menu sample Reel with sound"><video src="samples/cafe-loop.mp4" poster="samples/cafe-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span class="pill top">Menu Reel</span><span class="pill bottom">▶ Watch with sound</span></a>
+<a class="phone v2" href="samples/coffee-full.mp4" target="_blank" rel="noopener" aria-label="Watch the coffee sample Reel with sound"><video src="samples/coffee-loop.mp4" poster="samples/coffee-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span class="pill top">Coffee Reel</span><span class="pill bottom">▶ Watch with sound</span></a>
+<a class="phone v3" href="samples/venue-full.mp4" target="_blank" rel="noopener" aria-label="Watch the venue sample Reel with sound"><video src="samples/venue-loop.mp4" poster="samples/venue-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span class="pill top">Venue Reel</span><span class="pill bottom">▶ Watch with sound</span></a>
 </div>
 </div>
 </section>
 
-<section class="proof">
-<div class="wrap">
-<p class="small" style="font-weight:600">Since 2016, campaigns for</p>
-<div class="names"><span>Grab</span><span>Indosat IM3</span><span>Erha</span><span>Puma</span><span>Thailand Tourism</span></div>
+<section style="background: #16171B; color: #F6F4EF; padding: 40px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px 56px; align-items: center; justify-content: space-between">
+<p style="margin: 0; flex: 1 1 520px; font-family: 'Space Grotesk', sans-serif; font-size: 26px; line-height: 1.3; font-weight: 600">Our editors have made campaigns for Grab, Indosat IM3 and Erha since 2016.</p>
 </div>
 </section>
 
-<section class="section">
+<section id="how" style="padding: 96px 0">
 <div class="wrap">
-<h2 class="h2" style="max-width:760px;margin-bottom:16px">Short-form video works. Keeping up with it is the hard part.</h2>
-<p class="lede" style="margin-bottom:48px">Most small brands know they should post Reels and TikToks every week. Few have the hours to do it well.</p>
-<div class="row">
-<div class="card"><h3>Filming is easy. Editing is the bottleneck.</h3><p>You have the footage on your phone. Turning it into twenty polished videos a month is another job entirely.</p></div>
-<div class="card"><h3>Busy weeks mean a quiet feed.</h3><p>Posting drops the moment trade picks up, which is exactly when people are looking for you.</p></div>
-<div class="card"><h3>Big shoots don't fit weekly posting.</h3><p>Video studios are built for one-off productions. You need volume, every week, from what you already have.</p></div>
+<p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #55565C">How it works</p>
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -1px; max-width: 760px">You run the venue. We run the Reels.</h2>
+<p style="margin: 0 0 48px; font-size: 19px; color: #3A3B40; max-width: 640px">Most editors wait for you to send a brief. We bring the plan, so the only thing on your list is filming.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 230px; background: #FFFFFF; border: 1px solid #E2DED4; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #B8360A">01 · We plan</p>
+<div style="background: #F6F4EF; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 13px">
+<p style="margin: 0; font-weight: 600">December shot list</p>
+<p style="margin: 0">☐ Coffee pour, top-down, 10 s</p>
+<p style="margin: 0">☐ New summer menu, each dish</p>
+<p style="margin: 0">☐ Saturday queue from the door</p>
+<p style="margin: 0">☐ Chef plating the special</p>
+</div>
+<p style="margin: 0; font-size: 15px; color: #3A3B40">A monthly shot list built around your menu, events and the local calendar.</p>
+</div>
+<div style="flex: 1 1 230px; background: #FFFFFF; border: 1px solid #E2DED4; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #B8360A">02 · You film</p>
+<div style="background: #F6F4EF; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 13px">
+<p style="margin: 0; font-weight: 600">Shared folder</p>
+<p style="margin: 0">IMG_4021.MOV · 0:42</p>
+<p style="margin: 0">IMG_4022.MOV · 1:15</p>
+<p style="margin: 0">IMG_4030.MOV · 0:28</p>
+<p style="margin: 0; color: #55565C">Uploaded from your phone</p>
+</div>
+<p style="margin: 0; font-size: 15px; color: #3A3B40">About 20 minutes of phone footage a month. No editing, no captions, no stress.</p>
+</div>
+<div style="flex: 1 1 230px; background: #FFFFFF; border: 1px solid #E2DED4; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #B8360A">03 · You approve</p>
+<div style="background: #F6F4EF; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<p style="margin: 0; font-weight: 600">This week's Reels</p>
+<div style="display: flex; justify-content: space-between; align-items: center"><span>Summer menu drop</span><span style="background: #D6F0DC; color: #1E5B2E; border-radius: 999px; padding: 2px 8px; font-weight: 600">Approved</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span>Latte art slow-mo</span><span style="background: #D6F0DC; color: #1E5B2E; border-radius: 999px; padding: 2px 8px; font-weight: 600">Approved</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span>Saturday rush</span><span style="background: #FFE7D6; color: #8A3A0F; border-radius: 999px; padding: 2px 8px; font-weight: 600">Review</span></div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #3A3B40">One link to review the batch. Nothing goes live without your OK.</p>
+</div>
+<div style="flex: 1 1 230px; background: #FFFFFF; border: 1px solid #E2DED4; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #B8360A">04 · We post</p>
+<div style="background: #F6F4EF; border-radius: 10px; padding: 14px; font-size: 12px">
+<p style="margin: 0 0 8px; font-weight: 600; font-size: 13px">Posting calendar</p>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; text-align: center">
+<span style="color: #55565C">M</span><span style="color: #55565C">T</span><span style="color: #55565C">W</span><span style="color: #55565C">T</span><span style="color: #55565C">F</span><span style="color: #55565C">S</span><span style="color: #55565C">S</span>
+<span style="background: #FF6A2B; border-radius: 4px; height: 18px"></span><span style="background: #E2DED4; border-radius: 4px; height: 18px"></span><span style="background: #FF6A2B; border-radius: 4px; height: 18px"></span><span style="background: #E2DED4; border-radius: 4px; height: 18px"></span><span style="background: #FF6A2B; border-radius: 4px; height: 18px"></span><span style="background: #FF6A2B; border-radius: 4px; height: 18px"></span><span style="background: #E2DED4; border-radius: 4px; height: 18px"></span>
 </div>
 </div>
-</section>
-
-<section id="how" class="section dark">
-<div class="wrap">
-<p class="eyebrow">How it works</p>
-<h2 class="h2" style="max-width:760px;margin-bottom:56px">One upload a month. A full feed of short videos back.</h2>
-<div class="row" style="gap:32px">
-<div class="step"><p class="num">01</p><h3>Get your shot list</h3><p>Each month we send a simple list of clips to film on your phone: your space, your products, your people.</p></div>
-<div class="step"><p class="num">02</p><h3>Drop the raw clips</h3><p>Upload everything to a shared folder. No editing, no captions, no stress about getting it perfect.</p></div>
-<div class="step"><p class="num">03</p><h3>We edit and write</h3><p>Hooks, cuts, captions, on-brand graphics and trending audio, planned around your local calendar.</p></div>
-<div class="step"><p class="num">04</p><h3>You approve, we post</h3><p>Review the month in one link. Nothing goes live without your OK. We schedule it to Instagram and TikTok.</p></div>
+<p style="margin: 0; font-size: 15px; color: #3A3B40">Scheduled to Instagram and TikTok at the times your locals scroll. We reply to comments too.</p>
 </div>
-</div>
-</section>
-
-<section class="section">
-<div class="wrap">
-<h2 class="h2" style="margin-bottom:48px">Made for brands people want to see, not just read about.</h2>
-<div class="row">
-<div class="card"><h3 class="h3big">Food &amp; drink</h3><p style="margin-bottom:16px">Cafés, restaurants, bakeries and food brands.</p><ul><li>Behind-the-pass and prep moments</li><li>New menu and specials drops</li><li>Regulars, staff and the room on a busy night</li></ul></div>
-<div class="card"><h3 class="h3big">Beauty &amp; skincare</h3><p style="margin-bottom:16px">Indie skincare, cosmetics, salons and clinics.</p><ul><li>Texture shots, routines and how-to-use</li><li>Before-and-after and results stories</li><li>Founder and ingredient explainers</li></ul></div>
-<div class="card"><h3 class="h3big">Fashion &amp; accessories</h3><p style="margin-bottom:16px">Independent labels, boutiques and online stores.</p><ul><li>New drops, try-ons and styling ideas</li><li>Fit, fabric and detail close-ups</li><li>Restocks, sales and behind the brand</li></ul></div>
-</div>
-</div>
-</section>
-
-<section id="work" class="section sand">
-<div class="wrap">
-<p class="eyebrow">Our work</p>
-<h2 class="h2" style="max-width:820px;margin-bottom:16px">Eight years of campaigns for brands that measure everything.</h2>
-<p class="lede" style="margin-bottom:48px">The same team, and the same standards, now working with small and growing brands in Australia.</p>
-<div class="row">
-<div class="case"><p class="client">Grab</p><h3>Nine campaigns, from GrabMart to GrabExpress</h3><p class="big">20.4M</p><p class="what">impressions, 375% of target</p><p class="note">250+ creators across foodie, lifestyle, comedy and family audiences.</p></div>
-<div class="case"><p class="client">Indosat IM3</p><h3>Collabonation, 2020 to present</h3><p class="big">26.8M</p><p class="what">impressions, 7,400+ pieces of fan content</p><p class="note">170 creators and communities across tours, camps and Ramadan series.</p></div>
-<div class="case"><p class="client">Thailand Tourism</p><h3>Promoting Thailand to Indonesian travellers</h3><p class="big">272%</p><p class="what">of impression target, 9.96M impressions</p><p class="note">71 creators, on-site content production in Thailand and OOH in 4 cities.</p></div>
-</div>
-</div>
-</section>
-
-<section class="section why">
-<div class="wrap">
-<div class="left">
-<h2 class="h2" style="margin-bottom:16px">A senior team that works on your clock.</h2>
-<p class="lede">We're based in Jakarta, three to four hours behind Sydney and Melbourne. Your account lead is online through your business day, and your content is made by the people who run campaigns for Grab and IM3, not handed down to juniors.</p>
-</div>
-<div class="grid">
-<div><h3>You approve everything</h3><p>Every post is reviewed by you before it goes out. Request changes in one click.</p></div>
-<div><h3>No lock-in</h3><p>Month-to-month. Stay because it's working, not because of a contract.</p></div>
-<div><h3>Written for Australians</h3><p>Natural Australian English, planned around your holidays, seasons and local moments.</p></div>
-<div><h3>Volume without the drop in quality</h3><p>A production workflow built for dozens of videos a month, not one hero film.</p></div>
 </div>
 </div>
 </section>
 
-<section id="packages" class="section packages">
+<section style="padding: 0 0 96px">
 <div class="wrap">
-<p class="eyebrow">Packages</p>
-<h2 class="h2" style="margin-bottom:16px">Pick your volume. Change it any month.</h2>
-<p class="lede" style="margin-bottom:48px">Prices in AUD, excluding GST. Ad spend is always separate.</p>
-<div class="row" style="align-items:stretch">
-<div class="pkg">
-<div><h3>Starter</h3><p class="desc">For brands getting consistent for the first time.</p></div>
-<p><span class="small">From </span><span class="price">A$1,200</span><span class="small"> /month</span></p>
-<ul><li>15 short videos a month</li><li>1 platform (Instagram or TikTok)</li><li>Captions, hooks and scheduling</li><li>Monthly shot list</li></ul>
-<a class="btn" href="#audit">Start with an audit</a>
-</div>
-<div class="pkg featured">
-<div><span class="badge">Most popular</span><h3>Growth</h3><p class="desc">For brands ready to post almost daily.</p></div>
-<p><span class="small">From </span><span class="price">A$2,200</span><span class="small"> /month</span></p>
-<ul><li>30 short videos a month</li><li>Instagram and TikTok</li><li>Comment and DM replies</li><li>Monthly performance report</li></ul>
-<a class="btn btn-accent" href="#audit">Start with an audit</a>
-</div>
-<div class="pkg">
-<div><h3>Pro</h3><p class="desc">For brands spending on ads and scaling fast.</p></div>
-<p><span class="small">From </span><span class="price">A$3,500</span><span class="small"> /month</span></p>
-<ul><li>45–60 short videos a month</li><li>Content strategy and monthly planning call</li><li>Ad creative variations</li><li>Meta ads management</li></ul>
-<a class="btn" href="#audit">Start with an audit</a>
-</div>
-</div>
-<div class="pilot">
-<p style="max-width:760px"><strong>Not sure yet? Try a 4-week pilot.</strong> A fixed-price month of short videos so you can see the results before committing to anything.</p>
-<a href="#audit" style="font-weight:600">Ask about the pilot</a>
+<h2 style="margin: 0 0 40px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3vw, 38px); line-height: 1.1; letter-spacing: -1px; max-width: 760px">Built around the moments that bring people in.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 230px; border-top: 2px solid #16171B; padding-top: 16px"><h3 style="margin: 0 0 8px; font-size: 19px">New menu launches</h3><p style="margin: 0; color: #3A3B40; font-size: 15px">Every dish gets its moment, the week it lands.</p></div>
+<div style="flex: 1 1 230px; border-top: 2px solid #16171B; padding-top: 16px"><h3 style="margin: 0 0 8px; font-size: 19px">Specials and quiet days</h3><p style="margin: 0; color: #3A3B40; font-size: 15px">A Reel on Tuesday morning for a Tuesday lunch.</p></div>
+<div style="flex: 1 1 230px; border-top: 2px solid #16171B; padding-top: 16px"><h3 style="margin: 0 0 8px; font-size: 19px">Events and seasons</h3><p style="margin: 0; color: #3A3B40; font-size: 15px">Mother's Day, Christmas, footy finals, summer menus.</p></div>
+<div style="flex: 1 1 230px; border-top: 2px solid #16171B; padding-top: 16px"><h3 style="margin: 0 0 8px; font-size: 19px">The people behind it</h3><p style="margin: 0; color: #3A3B40; font-size: 15px">Your baristas and chefs: the reason regulars come back.</p></div>
 </div>
 </div>
 </section>
 
-<section id="audit" class="section audit">
-<div class="wrap">
-<div class="copy">
-<h2>Get a free video audit of your socials.</h2>
-<p>We'll record a short video walking through your Instagram and TikTok: what's working, three things you're missing, and one of your own posts remade as a Reel.</p>
-<p style="font-size:16px;font-weight:500">Free, no call required. Back to you within 3 business days.</p>
+<section id="work" style="padding: 96px 0; background: #ECE8DE">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0">
+<p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #55565C">Case-study rate</p>
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -1px">Happy to be featured? Get our case-study rate.</h2>
+<p style="margin: 0 0 24px; font-size: 19px; color: #3A3B40">If you're open to us sharing your results as a case study, you get a special monthly rate. You approve every word and number before anything goes out.</p>
+<a href="#audit" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #16171B; color: #F6F4EF; text-decoration: none; font-weight: 600">Ask about the case-study rate</a>
 </div>
-<!-- FORM: get a free access key at web3forms.com (sign up with hello@virallo.agency) and paste it below -->
-<form action="https://api.web3forms.com/submit" method="POST" aria-label="Request a free audit">
+<div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #55565C">What a case study covers</p>
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; line-height: 1.3; font-weight: 600">Your venue's story, told with your numbers and your words.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; color: #3A3B40">
+<li>✓ Posting before and after we started</li>
+<li>✓ Reach and engagement, month on month</li>
+<li>✓ A few lines from you about how it went</li>
+<li>✓ Nothing published until you sign it off</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="pricing" style="padding: 96px 0; background: #FFFFFF">
+<div class="wrap">
+<p style="margin: 0 0 12px; font-size: 14px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #55565C">Pricing</p>
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -1px">Start with one month. Stay because it works.</h2>
+<p style="margin: 0 0 40px; font-size: 19px; color: #3A3B40">Prices in AUD. Minimum one month, then month to month. Case-study rate available.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<div style="flex: 1 1 220px; border: 1px solid #E2DED4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Starter</h3>
+<p style="margin: 0"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">A$1,200</span><span style="font-size: 15px; color: #55565C"> /month</span></p>
+<p style="margin: 0; color: #3A3B40; flex-grow: 1">15 Reels a month on one platform.</p>
+</div>
+<div style="flex: 1 1 220px; border: 1px solid #E2DED4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Growth</h3>
+<p style="margin: 0"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">A$2,200</span><span style="font-size: 15px; color: #55565C"> /month</span></p>
+<p style="margin: 0; color: #3A3B40; flex-grow: 1">30 Reels, Instagram and TikTok, comment replies.</p>
+</div>
+<div style="flex: 1 1 220px; border: 1px solid #E2DED4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Multi-venue</h3>
+<p style="margin: 0"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700">A$3,500</span><span style="font-size: 15px; color: #55565C"> /month</span></p>
+<p style="margin: 0; color: #3A3B40; flex-grow: 1">45–60 Reels across your venues, planning call, ad creative.</p>
+</div>
+</div>
+<div style="margin-top: 20px; border-radius: 16px; background: #F6F4EF; padding: 24px 28px; display: flex; gap: 16px; align-items: flex-start">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16171B" stroke-width="1.6" aria-hidden="true" style="flex: none"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+<p style="margin: 0"><strong>On-time guarantee.</strong> If we miss the delivery dates agreed for your first month, we refund that month in full. We guarantee what we control: the volume, the quality bar and the deadlines.</p>
+</div>
+</div>
+</section>
+
+<section id="audit" style="padding: 96px 0; background: #FF6A2B">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(34px, 4vw, 52px); line-height: 1.04; letter-spacing: -1.5px">See what your venue could post. Free.</h2>
+<p style="margin: 0 0 16px; font-size: 19px">We'll look at your Instagram and show you what's working and where you're missing easy wins.</p>
+<p style="margin: 0; font-size: 16px; font-weight: 500">No call needed. Back to you within 3 business days.</p>
+</div>
+<form action="https://api.web3forms.com/submit" method="POST" style="flex: 1 1 400px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box" aria-label="Request a free audit">
 <input type="hidden" name="access_key" value="c6d07674-aab4-40ca-829e-2d61db3af73a">
 <input type="hidden" name="subject" value="New audit request — virallo.agency">
 <input type="hidden" name="from_name" value="virallo.agency">
 <input type="hidden" name="redirect" id="redirect" value="https://virallo.agency/thanks.html">
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<label>Your name<input type="text" name="name" required autocomplete="name"></label>
-<label>Business name<input type="text" name="business" required autocomplete="organization"></label>
-<label>Instagram or TikTok handle<input type="text" name="handle" placeholder="@yourbrand" required></label>
-<label>Email<input type="email" name="email" required autocomplete="email"></label>
-<button class="btn btn-dark" type="submit">Send me my audit</button>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Your name<input type="text" name="name" required autocomplete="name" style="min-height: 46px; border: 1px solid #C9C4B6; border-radius: 10px; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Venue name and suburb<input type="text" name="business" required autocomplete="organization" style="min-height: 46px; border: 1px solid #C9C4B6; border-radius: 10px; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Instagram handle<input type="text" name="handle" placeholder="@yourvenue" required style="min-height: 46px; border: 1px solid #C9C4B6; border-radius: 10px; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Email<input type="email" name="email" required autocomplete="email" style="min-height: 46px; border: 1px solid #C9C4B6; border-radius: 10px; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px"></label>
+<button type="submit" style="min-height: 52px; border: none; border-radius: 999px; background: #16171B; color: #F6F4EF; font: inherit; font-weight: 600; font-size: 17px; cursor: pointer">Send me my audit</button>
 </form>
 </div>
 </section>
 
-<section id="faq" class="section faq">
-<div class="wrap">
-<h2 class="h2">Questions</h2>
-<div class="list">
-<details><summary>Where is your team based?</summary><p>Jakarta, Indonesia. We work Australian business hours, and your account lead is available by email, WhatsApp or video call.</p></details>
-<details><summary>Do I need to film anything?</summary><p>Yes, but only raw clips on your phone. Our monthly shot list tells you exactly what to capture. We handle everything after that.</p></details>
-<details><summary>Is there a contract?</summary><p>No lock-in. Every package is month-to-month, and you can change volume or pause with notice before your next cycle.</p></details>
-<details><summary>Can you just edit, and we post ourselves?</summary><p>Yes. We can deliver finished videos to your folder and let your team schedule them.</p></details>
-<details><summary>Do you work with agencies?</summary><p>We do. We offer white-label short-form production for Australian agencies. <a href="mailto:hello@virallo.agency">Email us</a> for agency rates.</p></details>
+<section id="faq" style="padding: 96px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px">
+<h2 style="flex: 1 1 300px; margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -1px">Questions</h2>
+<div style="flex: 2 1 560px; min-width: 0">
+<div style="border-top: 1px solid #D6D1C4; padding: 22px 0"><h3 style="margin: 0 0 8px; font-size: 19px">Where is your team?</h3><p style="margin: 0; color: #3A3B40">One in-house team in Jakarta, working Australian business hours. No freelancers: the people on your first call make your videos.</p></div>
+<div style="border-top: 1px solid #D6D1C4; padding: 22px 0"><h3 style="margin: 0 0 8px; font-size: 19px">How much filming do I need to do?</h3><p style="margin: 0; color: #3A3B40">About 20 minutes a month on your phone, from our shot list. We can show your staff how in a 10-minute call.</p></div>
+<div style="border-top: 1px solid #D6D1C4; padding: 22px 0"><h3 style="margin: 0 0 8px; font-size: 19px">Do you guarantee views or sales?</h3><p style="margin: 0; color: #3A3B40">No one honestly can. We guarantee the volume, the quality and the deadlines, and we report what changed each month.</p></div>
+<div style="border-top: 1px solid #D6D1C4; border-bottom: 1px solid #D6D1C4; padding: 22px 0"><h3 style="margin: 0 0 8px; font-size: 19px">Is there a contract?</h3><p style="margin: 0; color: #3A3B40">Minimum one month. If you like it, you stay, month to month.</p></div>
 </div>
 </div>
 </section>
 
-</main>
-
-<footer>
-<div class="wrap">
-<div><a class="logo" href="#top"><img src="logo-white.png" alt="Virallo" width="118" height="36"></a><p>Short-form content for Australian brands. Since 2016.</p></div>
-<div><p><a href="mailto:hello@virallo.agency">hello@virallo.agency</a></p><p>PT Kala Maya Nusantara · Jakarta, Indonesia</p></div>
+<footer style="background: #16171B; color: #C9C7C0; padding: 48px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+<a href="#top"><img src="logo-white.png" alt="Virallo" width="118" height="36" style="display: block"></a>
+<p style="margin: 0; font-size: 15px"><a href="mailto:hello@virallo.agency" style="color: #F6F4EF">hello@virallo.agency</a> · PT Kala Maya Nusantara · Jakarta</p>
 </div>
 </footer>
 
+</div>
 <script>document.getElementById("redirect").value = location.origin + "/thanks.html";</script>
 <script>if(matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll(".phone video").forEach(v=>{v.removeAttribute("autoplay");v.pause();});}</script>
 </body>
